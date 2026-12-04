@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Thread | Clothing Brand</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: rgb(250, 250, 250);
+      color: rgb(40, 40, 40);
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin: 0 0 30px 0;
+      font-size: 32px;
+    }
+
+    header {
+      background-color: rgb(20, 20, 20);
+      padding: 15px 40px;
+    }
+
+    #header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    #logo {
+      margin: 0;
+      font-size: 28px;
+      color: rgb(255, 255, 255);
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 16px;
+    }
+
+    nav a.active {
+      color: rgb(255, 193, 7);
+    }
+
+    nav span {
+      color: rgb(255, 255, 255);
+      margin-left: 25px;
+      font-size: 16px;
+    }
+
+    #hero {
+      background-image: url('images/kouji-tsuru-5nN4fcLYPgY-unsplash.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 450px;
+    }
+
+    #hero-overlay {
+      background-color: rgba(0, 0, 0, 0.55);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #hero-overlay h2 {
+      margin: 0;
+      font-size: 48px;
+      color: rgb(255, 255, 255);
+    }
+
+    #hero-overlay p {
+      font-size: 20px;
+      color: rgb(230, 230, 230);
+      margin: 15px 0 25px 0;
+    }
+
+    #categories {
+      padding: 50px 40px;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .category-box {
+      background-color: rgb(255, 255, 255);
+      border: 1px solid rgb(220, 220, 220);
+      border-radius: 8px;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .category-box img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 8px 8px 0 0;
+    }
+
+    .category-box h3 {
+      margin: 15px 0 5px 0;
+    }
+
+    .category-box p {
+      margin: 0;
+      color: rgb(100, 100, 100);
+    }
+
+    #featured {
+      padding: 50px 40px;
+      background-color: rgb(238, 238, 238);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .product-box {
+      background-color: rgb(255, 255, 255);
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product-box img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .product-box h3 {
+      margin: 12px 0 5px 0;
+      font-size: 18px;
+    }
+
+    .price {
+      margin: 0 0 12px 0;
+      color: rgb(200, 30, 30);
+      font-weight: bold;
+    }
+
+    .buy-button {
+      background-color: rgb(20, 20, 20);
+      color: rgb(255, 255, 255);
+      padding: 8px 30px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .buy-button:hover {
+      background-color: rgb(255, 193, 7);
+      color: rgb(20, 20, 20);
+    }
+
+    .product-box img:hover {
+      opacity: 0.8;
+    }
+
+    .product-box:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    footer {
+      background-color: rgb(20, 20, 20);
+      color: rgb(200, 200, 200);
+      padding: 30px 40px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 0 0 8px 0;
+    }
+
+    #footer-brand {
+      font-size: 18px;
+      color: rgb(255, 255, 255);
+    }
+
+    #copyright {
+      font-size: 14px;
+      color: rgb(150, 150, 150);
+      margin: 0;
+    }
+    nav span {
+  color: rgb(255, 255, 255);
+  margin-left: 25px;
+  font-size: 16px;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div id="header-row">
+      <h1 id="logo">URBAN THREAD</h1>
+
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <span>Contact</span>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero">
+    <div id="hero-overlay">
+      <h2>Welcome to Urban Thread</h2>
+      <p>Style that fits your everyday life. New Winter Collection is here!</p>
+    </div>
+  </section>
+
+  <section id="categories">
+    <h2 class="section-title">Shop by Category</h2>
+
+    <div class="category-grid">
+
+      <div class="category-box">
+        <img src="images/clark-street-mercantile-qnKhZJPKFD8-unsplash (1).jpg" alt="Men's Clothing">
+        <h3>Men</h3>
+        <p>Shirts, hoodies, jeans and more</p>
+      </div>
+
+      <div class="category-box">
+        <img src="images/marcus-loke-xXJ6utyoSw0-unsplash.jpg" alt="Women's Clothing">
+        <h3>Women</h3>
+        <p>Dresses, tops, abayas and more</p>
+      </div>
+
+      <div class="category-box">
+        <img src="images/markus-spiske-TXvCcWl3nEI-unsplash.jpg" alt="Kids Clothing">
+        <h3>Kids</h3>
+        <p>Comfortable and colourful outfits</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="featured">
+    <h2 class="section-title">Featured Products</h2>
+
+    <div class="product-grid">
+
+      <div class="product-box">
+        <a href="product1.html"><img src="images/sonny-mauricio-yFwEQMYRF_0-unsplash.jpg" alt="Black Hoodie"></a>
+        <h3>Classic Black Hoodie</h3>
+        <p class="price">Rs. 3,499</p>
+        <a href="product1.html" class="buy-button">Buy</a>
+      </div>
+
+      <div class="product-box">
+        <a href="product2.html"><img src="images/caio-coelho-QRN47la37gw-unsplash.jpg" alt="Denim Jacket"></a>
+        <h3>Blue Denim Jacket</h3>
+        <p class="price">Rs. 4,999</p>
+        <a href="product2.html" class="buy-button">Buy</a>
+      </div>
+
+      <div class="product-box">
+        <a href="product3.html"><img src="images/sanju-pandita-ThFt_UEYlk0-unsplash.jpg" alt="Summer Dress"></a>
+        <h3>Floral Summer Dress</h3>
+        <p class="price">Rs. 3,999</p>
+        <a href="product3.html" class="buy-button">Buy</a>
+      </div>
+
+      <div class="product-box">
+        <a href="product4.html"><img src="images/mediamodifier-0UBg7jhsSxs-unsplash.jpg" alt="White T-Shirt"></a>
+        <h3>Plain White T-Shirt</h3>
+        <p class="price">Rs. 1,299</p>
+        <a href="product4.html" class="buy-button">Buy</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p id="footer-brand">URBAN THREAD</p>
+    <p>Faisalabad, Pakistan | info@urbanthread.com | +92 300 1234567</p>
+    <p id="copyright">&copy; 2026 Urban Thread. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
